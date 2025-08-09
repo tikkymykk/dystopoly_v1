@@ -1,0 +1,19 @@
+# Unreal Engine
+Saved/
+DerivedDataCache/
+Intermediate/
+Binaries/
+Build/
+*.sln
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.log
+*.tmp
+*.uasset
+*.umap
+*.db
+.vscode/
+.DS_Store
+Thumbs.db
